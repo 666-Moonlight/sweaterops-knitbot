@@ -136,7 +136,7 @@ elif [[ "$MODE" == "ssh" ]]; then
   echo "🚀 Deploying '$SPRITE_NAME' via Sprites 2 SSH ($CTRL_HOST)..."
   run_cmd ssh -T "$CTRL_HOST" sprite create "$SPRITE_NAME" || true
   run_cmd scp "$TMP_TAR" "${SPRITE_HOST}:/tmp/sweaterops.tar.gz"
-  run_cmd ssh -T "$CTRL_HOST" sprite exec "$SPRITE_NAME" --timeout-ms 300000 -- "$REMOTE_SETUP_CMD"
+  run_cmd ssh -T "$CTRL_HOST" sprite exec "$SPRITE_NAME" --timeout-ms 300000 "$REMOTE_SETUP_CMD"
   run_cmd ssh -T "$CTRL_HOST" sprite service register "$SPRITE_NAME" http --port 8080 --protocol http -- "$REMOTE_DIR/run.sh"
   if [[ "$URL_AUTH" == "public" ]]; then
     run_cmd ssh -T "$CTRL_HOST" sprite update "$SPRITE_NAME" --public
