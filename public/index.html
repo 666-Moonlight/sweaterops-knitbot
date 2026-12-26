@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SweaterOps — Grandma's KnitBot 9000 | Fly.io Sprites 2 Agent</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-tackiness="2" data-lights="on" data-snow="on">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to SweaterOps console</a>
+
+  <div class="snow-layer" id="snow-layer" aria-hidden="true"></div>
+
+  <div class="lights-strand" id="lights-strand" aria-hidden="true">
+    <span class="bulb bulb-red"></span>
+    <span class="bulb bulb-gold"></span>
+    <span class="bulb bulb-emerald"></span>
+    <span class="bulb bulb-cyan"></span>
+    <span class="bulb bulb-magenta"></span>
+    <span class="bulb bulb-red"></span>
+    <span class="bulb bulb-gold"></span>
+    <span class="bulb bulb-emerald"></span>
+    <span class="bulb bulb-cyan"></span>
+    <span class="bulb bulb-magenta"></span>
+    <span class="bulb bulb-red"></span>
+    <span class="bulb bulb-gold"></span>
+    <span class="bulb bulb-emerald"></span>
+    <span class="bulb bulb-cyan"></span>
+  </div>
+
+  <div class="fair-isle-band" aria-hidden="true"></div>
+
+  <header class="sweater-header">
+    <div class="header-inner">
+      <div class="mascot-lockup">
+        <svg class="knitbot-svg" role="img" viewBox="0 0 120 120" width="96" height="96">
+          <title>Grandma's KnitBot 9000 knitted robot mascot wearing a holiday pom-pom hat</title>
+          <!-- Pom-pom Santa Hat -->
+          <path d="M26 42 C32 14, 72 10, 92 26 L86 42 Z" fill="#c81d25" stroke="#fff8e7" stroke-width="3" stroke-linejoin="round"/>
+          <circle cx="96" cy="24" r="9" fill="#fff8e7" stroke="#f5b700" stroke-width="2.5"/>
+          <rect x="22" y="38" width="70" height="12" rx="6" fill="#fff8e7" stroke="#0f3d2e" stroke-width="2.5"/>
+          <!-- Knitted Robot Head -->
+          <rect x="24" y="48" width="66" height="48" rx="12" fill="#135c43" stroke="#f5b700" stroke-width="3.5"/>
+          <!-- Stitch lines -->
+          <path d="M30 56 H84 M30 88 H84" stroke="#f5b700" stroke-width="2" stroke-dasharray="4 4"/>
+          <!-- CRT Knit Face -->
+          <rect x="34" y="59" width="46" height="24" rx="6" fill="#091f18" stroke="#fff8e7" stroke-width="2"/>
+          <!-- Eyes -->
+          <rect x="44" y="66" width="8" height="8" rx="2" fill="#70f3b8"/>
+          <rect x="62" y="66" width="8" height="8" rx="2" fill="#70f3b8"/>
+          <!-- Smile -->
+          <path d="M46 78 Q57 83 68 78" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Sweater Collar & Yarn Ball -->
+          <path d="M26 98 L57 108 L88 98 L94 114 H20 Z" fill="#b31b2c" stroke="#fff8e7" stroke-width="2.5"/>
+          <circle cx="98" cy="96" r="12" fill="#f5b700" stroke="#7a1120" stroke-width="2.5"/>
+          <path d="M90 92 Q98 86 106 94 M89 99 Q98 94 107 101" fill="none" stroke="#7a1120" stroke-width="2"/>
+        </svg>
+        <div>
+          <p class="eyebrow">FLY.IO HACK-MAS 2026 · PERSISTENT SPRITES 2 PERSONAL AGENT</p>
+          <h1>SweaterOps <span class="title-sub">Grandma's KnitBot 9000</span></h1>
+          <p class="tagline" id="mascot-caption">Stitched with zero secrets inside the Sprite, durable SQLite memory on disk, and unapologetically loud Fair Isle wool.</p>
+        </div>
+      </div>
+
+      <div class="header-badges" aria-label="Runtime status summary">
+        <span class="badge badge-gateway" id="gateway-mode-badge">Probing Gateway...</span>
+        <span class="badge badge-disk" id="disk-wake-badge">SQLite Wake #—</span>
+        <span class="badge badge-vault" id="vault-status-badge">Vault Audit Pending</span>
+      </div>
+    </div>
+
+    <div class="controls-bar">
+      <div class="dial-group">
+        <label for="tackiness-dial" class="control-label">
+          Tackiness Dial: <strong id="tackiness-label">Festive Jingle (2/3)</strong>
+        </label>
+        <input
+          id="tackiness-dial"
+          type="range"
+          min="1"
+          max="3"
+          step="1"
+          value="2"
+          aria-describedby="tackiness-hint"
+        >
+        <span id="tackiness-hint" class="control-hint">Cozy Knit → Festive Jingle → Maximum Sequin Chaos</span>
+      </div>
+
+      <div class="toggle-group">
+        <button type="button" class="btn btn-knit" id="toggle-lights-btn">Pause Lights</button>
+        <button type="button" class="btn btn-knit" id="toggle-snow-btn">Pause Snow</button>
+        <button type="button" class="btn btn-gold" id="refresh-gateway-btn">Re-probe Gateway</button>
+      </div>
+    </div>
+
+    <nav class="section-nav" aria-label="SweaterOps sections">
+      <ul>
+        <li><a href="#console-section">Agent Console</a></li>
+        <li><a href="#connectors-section">Connectors &amp; Box</a></li>
+        <li><a href="#ledger-section">SQLite Ledger</a></li>
+        <li><a href="#security-section">Zero-Secret Proof</a></li>
+        <li><a href="#traces-section">Gateway Traces</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="sequin-ticker" aria-hidden="true">
+    <span>★ CERTIFIED 0 API KEYS INSIDE THIS SWEATER ★ FLY.IO SPRITES 2 CONNECTOR GATEWAY ★ BOX CLOUD READY ★ DURABLE SQLITE ON DISK ★ MAXIMUM HOLIDAY WOOL ★</span>
+  </div>
+
+  <div id="live-status" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <main id="main-content" class="sweater-grid" tabindex="-1">
+    <!-- 1. Interactive Agent Console & Routine Deck -->
+    <section id="console-section" class="knit-card card-wide" aria-labelledby="console-heading">
+      <div class="card-head">
+        <div>
+          <h2 id="console-heading">KnitBot 9000 Personal Agent Console</h2>
+          <p class="card-sub">Run natural-language goals or one-click holiday routines across your Fly.io Sprites connectors.</p>
+        </div>
+        <div class="mood-picker">
+          <label for="knit-mood-select">Knit-Mood</label>
+          <select id="knit-mood-select" name="knitMood">
+            <option value="cozy-cocoa">Cozy Cocoa</option>
+            <option value="tinsel-overdrive">Tinsel Overdrive</option>
+            <option value="passive-aggressive-yarn">Passive-Aggressive Yarn</option>
+            <option value="zero-secret-zen">Zero-Secret Zen</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="routine-deck" role="group" aria-label="One-click personal routines">
+        <button type="button" class="btn btn-routine" data-routine="triage_github">
+          <span class="routine-icon" aria-hidden="true">🐙</span>
+          <span class="routine-text">
+            <strong>Triage GitHub Repos</strong>
+            <small>Repos + open issues/PRs via Gateway</small>
+          </span>
+        </button>
+        <button type="button" class="btn btn-routine btn-routine-box" data-routine="sort_box">
+          <span class="routine-icon" aria-hidden="true">📦</span>
+          <span class="routine-text">
+            <strong>Sort Box Files</strong>
+            <small>Box Cloud organizer &amp; search plan</small>
+          </span>
+        </button>
+        <button type="button" class="btn btn-routine" data-routine="festive_brief">
+          <span class="routine-icon" aria-hidden="true">🎄</span>
+          <span class="routine-text">
+            <strong>Generate Festive Daily Brief</strong>
+            <small>GitHub + Box + OpenRouter + SQLite</small>
+          </span>
+        </button>
+        <button type="button" class="btn btn-routine" data-routine="zero_secret_audit">
+          <span class="routine-icon" aria-hidden="true">🛡️</span>
+          <span class="routine-text">
+            <strong>Run Zero-Secret Audit</strong>
+            <small>Prove 0 raw keys &amp; 0 auth headers</small>
+          </span>
+        </button>
+      </div>
+
+      <form id="goal-form" class="goal-form">
+        <label for="goal-input" class="control-label">Ask KnitBot 9000 (natural-language planner)</label>
+        <p id="goal-hint" class="control-hint">Try: "Remember to submit Hack-mas video before midnight PST" or "Check my GitHub PRs and sort Box receipts"</p>
+        <div class="goal-row">
+          <input
+            id="goal-input"
+            name="prompt"
+            type="text"
+            required
+            maxlength="500"
+            aria-describedby="goal-hint"
+            placeholder="e.g., Draft my festive daily brief from GitHub and Box..."
+          >
+          <button type="submit" class="btn btn-primary" id="goal-submit-btn">Knit Plan</button>
+        </div>
+      </form>
+
+      <div id="agent-progress" class="progress-wrap" hidden>
+        <label for="agent-progress-bar">KnitBot is stitching connector calls...</label>
+        <progress id="agent-progress-bar"></progress>
+      </div>
+
+      <article class="output-panel" aria-labelledby="latest-output-heading">
+        <div class="output-head">
+          <h3 id="latest-output-heading">Latest Agent Output</h3>
+          <span class="pill" id="latest-run-meta">Ready for first stitch</span>
+        </div>
+        <pre id="latest-run-output" class="output-pre" role="region" aria-labelledby="latest-output-heading" tabindex="0"><code>Click any one-click routine above or enter a goal to see KnitBot 9000 orchestrate zero-secret Sprites connector calls and save history to SQLite.</code></pre>
+        <details id="latest-run-steps-wrap">
+          <summary>View tool execution steps</summary>
+          <ul id="latest-run-steps" class="steps-list">
+            <li>No steps executed yet.</li>
+          </ul>
+        </details>
+      </article>
+
+      <details class="history-disclosure">
+        <summary>Persisted Workflow Run History (<span id="run-history-count">0</span>)</summary>
+        <ul id="run-history-list" class="history-list"></ul>
+      </details>
+    </section>
+
+    <!-- 2. Connector Discovery & Live Workbench (GitHub / Box / Custom API) -->
+    <section id="connectors-section" class="knit-card card-wide" aria-labelledby="connectors-heading">
+      <div class="card-head">
+        <div>
+          <h2 id="connectors-heading">Sprites Connector Discovery &amp; Workbench</h2>
+          <p class="card-sub">Discovered dynamically via <code>GET &lt;gateway&gt;/list</code> — credentials stay encrypted in Fly.io's control plane.</p>
+        </div>
+        <span class="pill" id="gateway-endpoint-pill">Gateway: detecting...</span>
+      </div>
+
+      <ul id="connector-cards" class="connector-grid" role="list"></ul>
+
+      <div class="workbench-tabs" role="tablist" aria-label="Connector workbenches">
+        <button type="button" role="tab" id="tab-box" aria-selected="true" aria-controls="panel-box" class="tab-btn is-active">
+          📦 Box Organizer
+        </button>
+        <button type="button" role="tab" id="tab-github" aria-selected="false" aria-controls="panel-github" class="tab-btn">
+          🐙 GitHub Triage
+        </button>
+        <button type="button" role="tab" id="tab-custom" aria-selected="false" aria-controls="panel-custom" class="tab-btn">
+          🔌 Custom API Caller
+        </button>
+      </div>
+
+      <!-- Box Workbench Panel -->
+      <div id="panel-box" role="tabpanel" aria-labelledby="tab-box" class="workbench-panel">
+        <div class="panel-toolbar">
+          <div class="toolbar-actions">
+            <button type="button" class="btn btn-gold" id="box-load-root-btn">Load Root Folder (0)</button>
+            <button type="button" class="btn btn-knit" id="box-create-folder-open-btn">New Box Folder</button>
+          </div>
+          <search>
+            <form id="box-search-form" class="inline-form">
+              <label for="box-search-input" class="visually-hidden">Search Box files</label>
+              <input id="box-search-input" type="search" placeholder="Search Box files (e.g. receipt, draft)..." required>
+              <button type="submit" class="btn btn-primary">Search Box</button>
+            </form>
+          </search>
+        </div>
+
+        <p class="meta-line" id="box-breadcrumb">Active Box Folder: Root (0)</p>
+        <div class="split-two">
+          <div>
+            <h3>Box Entries</h3>
+            <ul id="box-entries-list" class="item-list" role="list"></ul>
+          </div>
+          <div>
+            <h3>KnitBot Organization Buckets</h3>
+            <ul id="box-buckets-list" class="item-list" role="list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- GitHub Workbench Panel -->
+      <div id="panel-github" role="tabpanel" aria-labelledby="tab-github" class="workbench-panel" hidden>
+        <div class="panel-toolbar">
+          <div class="toolbar-actions">
+            <button type="button" class="btn btn-gold" id="gh-refresh-btn">Load Repos &amp; Issues</button>
+            <button type="button" class="btn btn-primary" id="gh-new-issue-btn">Create GitHub Issue</button>
+          </div>
+        </div>
+        <div class="split-two">
+          <div>
+            <h3>Repositories</h3>
+            <ul id="gh-repos-list" class="item-list" role="list"></ul>
+          </div>
+          <div>
+            <h3>Open Issues &amp; Pull Requests</h3>
+            <ul id="gh-issues-list" class="item-list" role="list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Custom API Workbench Panel -->
+      <div id="panel-custom" role="tabpanel" aria-labelledby="tab-custom" class="workbench-panel" hidden>
+        <form id="custom-api-form" class="stack-form">
+          <div class="form-grid">
+            <div>
+              <label for="custom-connector-select">Discovered Connector</label>
+              <select id="custom-connector-select" name="connector"></select>
+            </div>
+            <div>
+              <label for="custom-method-select">HTTP Method</label>
+              <select id="custom-method-select" name="method">
+                <option value="GET">GET (Safe Read)</option>
+                <option value="POST">POST (JSON Action)</option>
+              </select>
+            </div>
+            <div>
+              <label for="custom-path-input">Relative Path</label>
+              <input id="custom-path-input" name="path" type="text" value="sleigh/telemetry" required>
+            </div>
+          </div>
+          <div>
+            <label for="custom-body-input">JSON Payload (for POST only)</label>
+            <textarea id="custom-body-input" name="body" rows="3" placeholder='{"note": "Hello from KnitBot 9000"}'></textarea>
+          </div>
+          <div>
+            <button type="submit" class="btn btn-primary">Send Zero-Auth Gateway Request</button>
+          </div>
+        </form>
+        <figure class="code-figure">
+          <figcaption id="custom-api-caption">Custom API Gateway Response:</figcaption>
+          <pre id="custom-api-output" class="output-pre" role="region" aria-labelledby="custom-api-caption" tabindex="0"><code>Select any discovered connector and send a GET or POST call to inspect the live gateway response.</code></pre>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. Personal Task & Memory Ledger (SQLite Disk Persistence) -->
+    <section id="ledger-section" class="knit-card" aria-labelledby="ledger-heading">
+      <div class="card-head">
+        <div>
+          <h2 id="ledger-heading">Personal Task &amp; Memory Ledger</h2>
+          <p class="card-sub">Stored in SQLite on the Sprite's durable disk so memory survives sleep/wake cycles.</p>
+        </div>
+      </div>
+
+      <dl class="disk-stats" id="disk-stats-list">
+        <div><dt>DB File</dt><dd id="stat-db-path">—</dd></div>
+        <div><dt>Disk Size</dt><dd id="stat-db-size">—</dd></div>
+        <div><dt>Wake Count</dt><dd id="stat-boot-count">—</dd></div>
+        <div><dt>Ledger Items</dt><dd id="stat-note-count">—</dd></div>
+      </dl>
+
+      <form id="note-form" class="stack-form">
+        <div class="form-grid-two">
+          <div>
+            <label for="note-title-input">Title</label>
+            <input id="note-title-input" name="title" type="text" required maxlength="140" placeholder="e.g., Review Box receipt folder before Jan 1">
+          </div>
+          <div>
+            <label for="note-kind-select">Kind</label>
+            <select id="note-kind-select" name="kind">
+              <option value="note">Note</option>
+              <option value="reminder">Reminder</option>
+              <option value="memory">Agent Memory</option>
+              <option value="brief">Brief</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="note-content-input">Details</label>
+          <textarea id="note-content-input" name="content" rows="2" maxlength="4000" placeholder="Persistent details stored in SQLite..."></textarea>
+        </div>
+        <div class="form-row-end">
+          <div class="grow">
+            <label for="note-tags-input">Tags (comma separated)</label>
+            <input id="note-tags-input" name="tags" type="text" placeholder="hackmas, sprites, box">
+          </div>
+          <button type="submit" class="btn btn-primary">Stitch Note</button>
+        </div>
+      </form>
+
+      <search class="ledger-filter">
+        <label for="note-search-input" class="visually-hidden">Filter ledger notes</label>
+        <input id="note-search-input" type="search" placeholder="Filter notes, reminders, briefs...">
+      </search>
+
+      <ul id="notes-list" class="notes-list" role="list"></ul>
+    </section>
+
+    <!-- 4. Zero-Secret Vault Proof Panel -->
+    <section id="security-section" class="knit-card" aria-labelledby="security-heading">
+      <div class="card-head">
+        <div>
+          <h2 id="security-heading">Zero-Secret Vault Proof</h2>
+          <p class="card-sub">Live audit of <code>process.env</code> key names (NEVER values) and outbound gateway headers.</p>
+        </div>
+        <button type="button" class="btn btn-knit" id="rerun-audit-btn">Re-run Audit</button>
+      </div>
+
+      <div class="vault-stamp" id="vault-stamp">
+        <p class="stamp-score" id="audit-score">—/100</p>
+        <p class="stamp-verdict" id="audit-verdict">Running zero-secret audit...</p>
+      </div>
+
+      <dl class="audit-metrics">
+        <div><dt>Env Keys Scanned</dt><dd id="audit-keys-scanned">—</dd></div>
+        <div><dt>Flagged Secret Keys</dt><dd id="audit-flagged-count">—</dd></div>
+        <div><dt>Env Values Read</dt><dd id="audit-values-read">0 (Never)</dd></div>
+        <div><dt>Auth Headers Sent</dt><dd id="audit-auth-headers">0</dd></div>
+      </dl>
+
+      <div id="audit-flagged-wrap" class="alert-box" role="alert" hidden>
+        <strong>Flagged secret-like env key names detected:</strong>
+        <span id="audit-flagged-list"></span>
+      </div>
+
+      <details>
+        <summary>Inspect scanned environment variable names (names only)</summary>
+        <ul id="audit-env-names" class="env-chip-list" role="list"></ul>
+      </details>
+    </section>
+
+    <!-- 5. Live Gateway Trace Inspector -->
+    <section id="traces-section" class="knit-card card-wide" aria-labelledby="traces-heading">
+      <div class="card-head">
+        <div>
+          <h2 id="traces-heading">Live Sprites Gateway Trace Inspector</h2>
+          <p class="card-sub">Every outbound connector call is logged to SQLite with method, provider, path, latency, and proof of zero Authorization headers.</p>
+        </div>
+        <button type="button" class="btn btn-knit" id="refresh-traces-btn">Refresh Traces</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="trace-table">
+          <caption>Outbound Fly.io Sprites Connector Gateway calls persisted in SQLite</caption>
+          <thead>
+            <tr>
+              <th scope="col">Time</th>
+              <th scope="col">Mode</th>
+              <th scope="col">Method</th>
+              <th scope="col">Provider</th>
+              <th scope="col">Path</th>
+              <th scope="col">Status</th>
+              <th scope="col">Latency</th>
+              <th scope="col">Auth Header</th>
+              <th scope="col">Details</th>
+            </tr>
+          </thead>
+          <tbody id="traces-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div class="fair-isle-band" aria-hidden="true"></div>
+
+  <footer class="sweater-footer">
+    <p>
+      <strong>SweaterOps (Grandma's KnitBot 9000)</strong> · Built for <strong>Fly.io Hack-mas 2026</strong> on Node.js 22 + built-in <code>node:sqlite</code> + Fly.io Sprites Connector Gateway.
+    </p>
+    <p class="footer-note">Zero third-party secrets inside this Sprite. Pure wool, zero build step, durable disk state.</p>
+  </footer>
+
+  <!-- Native Modal Dialog: Trace Detail Inspector -->
+  <dialog id="trace-dialog" closedby="any" aria-labelledby="trace-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <h1 id="trace-dialog-title">Gateway Trace Inspector</h1>
+        <form method="dialog">
+          <button type="submit" value="close" class="btn btn-knit" autofocus>Close</button>
+        </form>
+      </div>
+      <dl class="dialog-kv" id="trace-dialog-meta"></dl>
+      <figure class="code-figure">
+        <figcaption id="trace-preview-caption">Truncated Safe Response Preview:</figcaption>
+        <pre id="trace-dialog-preview" class="output-pre" role="region" aria-labelledby="trace-preview-caption" tabindex="0"><code></code></pre>
+      </figure>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog: Create GitHub Issue via Gateway -->
+  <dialog id="github-issue-dialog" closedby="any" aria-labelledby="github-issue-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <h1 id="github-issue-title">Open GitHub Issue via Sprites Gateway</h1>
+        <form method="dialog">
+          <button type="submit" value="cancel" class="btn btn-knit">Close</button>
+        </form>
+      </div>
+      <form id="github-issue-form" class="stack-form">
+        <div>
+          <label for="gh-issue-repo">Repository (owner/repo)</label>
+          <input id="gh-issue-repo" name="repo" type="text" required autofocus placeholder="hackmas-maker/sweaterops-knitbot-9000">
+        </div>
+        <div>
+          <label for="gh-issue-title-input">Issue Title</label>
+          <input id="gh-issue-title-input" name="title" type="text" required maxlength="200" placeholder="KnitBot triage note: tighten sweater seams">
+        </div>
+        <div>
+          <label for="gh-issue-body-input">Description</label>
+          <textarea id="gh-issue-body-input" name="body" rows="3" placeholder="Opened without any GitHub token stored in this Sprite!"></textarea>
+        </div>
+        <div>
+          <label for="gh-issue-labels-input">Labels (comma separated)</label>
+          <input id="gh-issue-labels-input" name="labels" type="text" value="knitbot-triage, hackmas">
+        </div>
+        <div class="dialog-actions">
+          <button type="button" class="btn btn-knit" id="gh-issue-cancel-btn">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create Issue via Gateway</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog: Create Box Folder via Gateway -->
+  <dialog id="box-folder-dialog" closedby="any" aria-labelledby="box-folder-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <h1 id="box-folder-title">Create Box Folder via Sprites Gateway</h1>
+        <form method="dialog">
+          <button type="submit" value="cancel" class="btn btn-knit">Close</button>
+        </form>
+      </div>
+      <form id="box-folder-form" class="stack-form">
+        <div>
+          <label for="box-folder-name-input">New Folder Name</label>
+          <input id="box-folder-name-input" name="name" type="text" required autofocus maxlength="120" placeholder="Holiday Receipts 2026">
+        </div>
+        <div>
+          <label for="box-folder-parent-input">Parent Folder ID</label>
+          <input id="box-folder-parent-input" name="parentId" type="text" value="0" required>
+        </div>
+        <div class="dialog-actions">
+          <button type="button" class="btn btn-knit" id="box-folder-cancel-btn">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create Box Folder</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

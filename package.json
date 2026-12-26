@@ -1,0 +1,26 @@
+{
+  "name": "sweaterops-knitbot-9000",
+  "version": "1.0.0",
+  "description": "SweaterOps (Grandma's KnitBot 9000) — Zero-secret persistent personal AI agent for Fly.io Sprites 2 & Hack-mas 2026",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "fly-io",
+    "sprites",
+    "hackmas",
+    "ai-agent",
+    "zero-secret",
+    "box",
+    "github",
+    "openrouter",
+    "ugly-sweater"
+  ],
+  "license": "MIT"
+}
