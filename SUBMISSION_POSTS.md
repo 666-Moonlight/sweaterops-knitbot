@@ -1,6 +1,6 @@
 # 🎄 SweaterOps (Grandma's KnitBot 9000) — Hack-mas 2026 Submission Kit
 
-Ready-to-post copy for the Fly.io Hack-mas 2026 submission form and social channels (X, Bluesky, LinkedIn, Reddit). Replace `<REPO_URL>` and `<LIVE_SPRITE_URL>` with your repository and public Sprite links before posting.
+Ready-to-post copy for the Fly.io Hack-mas 2026 submission form and social channels (X, Bluesky, LinkedIn, Reddit). Replace `https://github.com/666-Moonlight/sweaterops-knitbot` and `https://sweaterops-knitbot-calxg.sprites.app` with your repository and public Sprite links before posting.
 
 ---
 
@@ -24,8 +24,8 @@ A genuinely useful personal AI agent on Fly.io Sprites 2 wrapped in the loudest 
 
 Plus a 3-stage Tackiness Dial: Cozy Knit → MAXIMUM SEQUIN CHAOS ✨
 
-Demo: <LIVE_SPRITE_URL>
-Code: <REPO_URL>
+Demo: https://sweaterops-knitbot-calxg.sprites.app
+Code: https://github.com/666-Moonlight/sweaterops-knitbot
 
 #Hackmas #Flyio #Sprites
 ```
@@ -41,8 +41,8 @@ It's a persistent personal AI agent running on Fly.io Sprites 2 with zero raw th
 
 Oh, and it has twinkling fairy lights, knitted Fair Isle SVG borders, and a "Maximum Sequin Chaos" Tackiness Dial.
 
-Live Sprite: <LIVE_SPRITE_URL>
-Repo: <REPO_URL>
+Live Sprite: https://sweaterops-knitbot-calxg.sprites.app
+Repo: https://github.com/666-Moonlight/sweaterops-knitbot
 ```
 
 ---
@@ -64,8 +64,8 @@ What KnitBot 9000 actually does:
 • **Live Zero-Secret Vault Proof & Trace Inspector**: Audits `process.env` key names only (never values) and verifies 0 outbound auth headers across every logged gateway call.
 • **Tackiness Dial**: Crank the Fair Isle sweater UI from "Cozy Knit" to "Maximum Sequin Chaos" (complete with pauseable twinkling lights and snowfall).
 
-Live demo: <LIVE_SPRITE_URL>
-Source code: <REPO_URL>
+Live demo: https://sweaterops-knitbot-calxg.sprites.app
+Source code: https://github.com/666-Moonlight/sweaterops-knitbot
 
 #Flyio #Hackmas #AIAgents #CloudSecurity #DeveloperTools
 ```
@@ -90,6 +90,6 @@ For Fly.io's Hack-mas 2026 hackathon (tag: @flydotio), I wanted to build a perso
   - **Custom API Caller**: Fire safe `GET`/`POST` calls against any custom connector returned by `/list`.
 - **The Ugly Sweater UI**: Pure vanilla HTML/CSS/ES modules (zero build step), Fair Isle SVG knit bands, twinkling holiday lights (with pause button + `prefers-reduced-motion` support), knitted KnitBot SVG mascot, and a 3-stage **Tackiness Dial** (*Cozy Knit → Festive Jingle → Maximum Sequin Chaos*).
 
-- Live Sprite demo: <LIVE_SPRITE_URL>
-- Source & 3-step Sprites 2 deploy script (`flyctl` / `ssh` / HTTP API `2026-12-01`): <REPO_URL>
+- Live Sprite demo: https://sweaterops-knitbot-calxg.sprites.app
+- Source & 3-step Sprites 2 deploy script (`flyctl` / `ssh` / HTTP API `2026-12-01`): https://github.com/666-Moonlight/sweaterops-knitbot
 ```

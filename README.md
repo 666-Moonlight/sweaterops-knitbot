@@ -1,5 +1,8 @@
 # 🧶 SweaterOps — Grandma's KnitBot 9000
 
+> **Live Fly.io Sprites 2 Demo:** https://sweaterops-knitbot-calxg.sprites.app  
+> **GitHub Repository:** https://github.com/666-Moonlight/sweaterops-knitbot
+
 > **A genuinely useful, zero-secret persistent personal AI agent for [Fly.io Sprites 2](https://docs.fly.io/sprites), stitched inside the world's loudest Fair Isle holiday sweater for [Fly.io Hack-mas 2026](https://fly.io/hackmas/).**
 
 - 🎯 **Targeting**: **Grand Prize ($2,500)** · **The Ugliest Sweater Award ($1,000)** · **Box Partner Prize ($1,500)**
