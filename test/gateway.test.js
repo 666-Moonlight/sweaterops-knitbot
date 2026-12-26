@@ -120,7 +120,7 @@ function createMockSpritesGateway() {
       ]);
     }
 
-    if (req.url.startsWith('/v1/gateway/box/conn_box_live/folders/0/items')) {
+    if (req.url.startsWith('/v1/gateway/box/conn_box_live/2.0/folders/0/items')) {
       return reply(200, {
         total_count: 2,
         entries: [
@@ -130,14 +130,14 @@ function createMockSpritesGateway() {
       });
     }
 
-    if (req.url.startsWith('/v1/gateway/box/conn_box_live/search')) {
+    if (req.url.startsWith('/v1/gateway/box/conn_box_live/2.0/search')) {
       return reply(200, {
         total_count: 1,
         entries: [{ id: 'f1', type: 'file', name: 'Q4-Receipt.csv', size: 1024 }],
       });
     }
 
-    if (req.url === '/v1/gateway/box/conn_box_live/folders' && req.method === 'POST') {
+    if (req.url === '/v1/gateway/box/conn_box_live/2.0/folders' && req.method === 'POST') {
       return reply(201, {
         id: 'd99',
         type: 'folder',

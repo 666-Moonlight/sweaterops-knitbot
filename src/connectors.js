@@ -186,23 +186,24 @@ export function createConnectorHandlers({ gateway }) {
 
   // ---- Box Connector ($1,500 Box Partner Prize!) ----
   async function boxRequestWithVersionFallback({ connectionId, method = 'GET', path, body, summary }) {
+    const versionedPath = path.startsWith('2.0/') ? path : `2.0/${path}`;
     const first = await gateway.callConnector({
       provider: 'box',
       connectionId,
       method,
-      path,
+      path: versionedPath,
       body,
       summary,
     });
-    // If a custom Box connector points to https://api.box.com without /2.0, retry with 2.0/ prefix on 404.
-    if (!first.ok && first.status === 404 && !path.startsWith('2.0/')) {
+    // Fallback for custom Box connectors whose base_api_url already ends with /2.0.
+    if (!first.ok && (first.status === 404 || first.status === 403) && versionedPath !== path) {
       return gateway.callConnector({
         provider: 'box',
         connectionId,
         method,
-        path: `2.0/${path}`,
+        path,
         body,
-        summary: `${summary} (2.0 path fallback)`,
+        summary: `${summary} (unprefixed fallback)`,
       });
     }
     return first;
