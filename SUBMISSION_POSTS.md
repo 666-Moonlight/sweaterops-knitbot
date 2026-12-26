@@ -1,6 +1,6 @@
 # 🎄 SweaterOps (Grandma's KnitBot 9000) — Hack-mas 2026 Submission Kit
 
-Ready-to-post copy for the Fly.io Hack-mas 2026 submission form and social channels (X, Bluesky, LinkedIn, Reddit). Replace `https://github.com/666-Moonlight/sweaterops-knitbot` and `https://sweaterops-knitbot-calxg.sprites.app` with your repository and public Sprite links before posting.
+Ready-to-post copy for the Fly.io Hack-mas 2026 submission form and social channels (X, Bluesky, LinkedIn, Reddit). Your live Fly.io Sprite and public GitHub repository URLs are already pre-filled below.
 
 ---
 
